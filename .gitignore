@@ -1,0 +1,63 @@
+# Gradle
+.gradle/
+build/
+!**/src/**/build/
+
+# Kotlin
+.kotlin/
+.konan/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+out/
+
+# Android
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+
+# Signing
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+*.p12
+*.mobileprovision
+
+# Xcode
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcarchive
+*.dSYM
+*.dSYM.zip
+*.ipa
+**/xcshareddata/WorkspaceSettings.xcsettings
+
+# CocoaPods
+Pods/
+
+# Swift Package Manager
+.build/
+
+# Kotlin JS / Wasm
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+secrets.properties
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
