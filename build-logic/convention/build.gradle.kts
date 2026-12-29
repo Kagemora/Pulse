@@ -10,3 +10,12 @@ dependencies {
     implementation(libs.android.gradlePlugin)
     implementation(libs.kotlin.gradlePlugin)
 }
+
+gradlePlugin {
+    plugins {
+        register("kmpLibrary") {
+            id = "pulse.kmp.library"
+            implementationClass = "KmpLibraryConventionPlugin"
+        }
+    }
+}
