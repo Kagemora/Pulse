@@ -1,6 +1,7 @@
 rootProject.name = "Pulse"
 
 pluginManagement {
+    includeBuild("build-logic")
     repositories {
         google {
             mavenContent {
