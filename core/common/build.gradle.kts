@@ -1,6 +1,5 @@
 plugins {
     id("pulse.kmp.library")
-    alias(libs.plugins.androidLint)
 }
 
 kotlin {
@@ -9,8 +8,6 @@ kotlin {
     // See: https://kotlinlang.org/docs/multiplatform-discover-project.html#targets
     android {
         namespace = "com.kagemora.pulse.core.common"
-
-        withHostTestBuilder {}
 
         withDeviceTestBuilder {
             sourceSetTreeName = "test"
