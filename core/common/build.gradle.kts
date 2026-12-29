@@ -9,21 +9,14 @@ kotlin {
     // See: https://kotlinlang.org/docs/multiplatform-discover-project.html#targets
     android {
         namespace = "com.kagemora.pulse.core.common"
-        compileSdk {
-            version = release(libs.versions.android.compileSdk.get().toInt()) {
-                minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()
-            }
-        }
 
-        minSdk = libs.versions.android.minSdk.get().toInt()
-
-        withHostTestBuilder {
-        }
+        withHostTestBuilder {}
 
         withDeviceTestBuilder {
             sourceSetTreeName = "test"
         }.configure {
-            instrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+            instrumentationRunner =
+                "androidx.test.runner.AndroidJUnitRunner"
         }
     }
 
